@@ -23,7 +23,7 @@ I work on **Data-Centric Efficient AI** — making large-scale 3D data usable at
 
 | | |
 |---|---|
-| **[ICLR 2027]** Patch-Level Codebook Parameterization for Dataset Distillation &nbsp; \[[paper](<https://openreview.net/forum?id=X5cOmaVRdz&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)>)\] | *Co-first author* |
+| **[ICLR 2027]** Patch-Level Codebook Parameterization for Dataset Distillation &nbsp; \[[paper](<https://openreview.net/forum?id=X5cOmaVRdz&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)>)\] \[[code](https://github.com/yimjae0/Codebook-DD)\] | *Co-first author* |
 | **[ICLR 2026]** Parameterization-Based Dataset Distillation of 3D Point Clouds through Learnable Shape Morphing &nbsp; \[[paper](https://openreview.net/forum?id=Qe7dKZOtWM)\] \[[code](https://github.com/yimjae0/3DDP)\] | *Co-first author* |
 | **[NeurIPS 2025]** Dataset Distillation of 3D Point Clouds via Distribution Matching &nbsp; \[[paper](https://openreview.net/forum?id=YtmfBtIOPQ)\] \[[code](https://github.com/donguk071/SADM)\] | *Co-first author* |
 | **[ICIP Workshop 2025]** Class-Aware Coreset Selection for 3D Point Clouds Classification &nbsp; \[[paper](https://ieeexplore.ieee.org/abstract/document/11386049)\] | *1st author* |
