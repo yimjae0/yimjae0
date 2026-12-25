@@ -3,7 +3,7 @@
 Ph.D. student at **UNIST** (Ulsan National Institute of Science and Technology)  
 Graduate School of Artificial Intelligence · [VIP Lab](https://vip.unist.ac.kr) · Advisor: Prof. Jae-Young Sim
 
-📧 yimjae0@unist.ac.kr &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=YwvMQCQAAAAJ&hl=ko) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jyyim6807/) &nbsp;·&nbsp; [CV](https://cdn.jsdelivr.net/gh/yimjae0/yimjae0@826c849c8369d3a14330d93c09805346f1117c5a/jyyim_CV.pdf) &nbsp;·&nbsp; [Website](https://yimjae0.github.io/)
+📧 yimjae0@unist.ac.kr &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=YwvMQCQAAAAJ&hl=ko) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jyyim6807/) &nbsp;·&nbsp; [CV](https://cdn.jsdelivr.net/gh/yimjae0/yimjae0@d90c560328d7e5f7bcaaa5c0b7cd8a08e0a345ef/jyyim_CV.pdf) &nbsp;·&nbsp; [Website](https://yimjae0.github.io/)
 
 ---
 
