@@ -11,7 +11,7 @@ Graduate School of Artificial Intelligence · [VIP Lab](https://vip.unist.ac.kr)
 
 I work on **Data-Centric Efficient AI** — making large-scale 3D data usable at a fraction of the cost.
 
-- 📦 Dataset Distillation & Coreset Selection
+- 📦 Dataset Distillation, Coreset Selection, Active Learning & Data Pruning
 - ☁️ 3D Point Cloud Processing & Compression
 - ⚡ Efficient Deep Learning
 
